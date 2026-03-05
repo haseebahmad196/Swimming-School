@@ -1,0 +1,84 @@
+{
+  "EN": {
+    "brandLine": "Premium swimming school",
+    "kicker": "Contact getWet",
+    "title": "Book a trial lesson",
+    "subtitle": "Share your goal and we’ll reply with the best next step.",
+    "sent": "Sent",
+    "fields": {
+      "name": { "label": "Full name", "hint": "Required", "placeholder": "Your name" },
+      "email": { "label": "Email", "hint": "Required", "placeholder": "you@example.com" },
+      "phone": { "label": "Phone", "hint": "Optional", "placeholder": "+49 …" },
+      "topic": { "label": "Topic", "hint": "Select" },
+      "message": {
+        "label": "Message",
+        "hint": "Required",
+        "placeholder": "Your level + goal (e.g., ‘adult beginner, want to feel calm in deep water’)."
+      }
+    },
+    "topics": [
+      "Trial lesson",
+      "Kids lessons",
+      "Adult beginner",
+      "Technique refinement",
+      "Pricing & scheduling"
+    ],
+    "consent": {
+      "text": "I agree to be contacted about my request.",
+      "note": "We never share your data. (demo)"
+    },
+    "cta": "Send message",
+    "contact": {
+      "email": "hello@getwet.school (demo)",
+      "phone": "+49 000 000000 (demo)"
+    },
+    "errors": {
+      "name": "Please enter your name.",
+      "emailRequired": "Please enter your email.",
+      "emailInvalid": "Please enter a valid email.",
+      "message": "Please add a short message.",
+      "consent": "Please confirm consent to be contacted."
+    }
+  },
+  "DE": {
+    "brandLine": "Premium Schwimmschule",
+    "kicker": "Kontakt getWet",
+    "title": "Probestunde buchen",
+    "subtitle": "Sag uns dein Ziel — wir melden uns mit dem besten nächsten Schritt.",
+    "sent": "Gesendet",
+    "fields": {
+      "name": { "label": "Vollständiger Name", "hint": "Pflicht", "placeholder": "Dein Name" },
+      "email": { "label": "E-Mail", "hint": "Pflicht", "placeholder": "du@beispiel.de" },
+      "phone": { "label": "Telefon", "hint": "Optional", "placeholder": "+49 …" },
+      "topic": { "label": "Thema", "hint": "Auswählen" },
+      "message": {
+        "label": "Nachricht",
+        "hint": "Pflicht",
+        "placeholder": "Dein Level + Ziel (z. B. „Erwachsenen-Anfänger, möchte mich im tiefen Wasser sicher fühlen“)."
+      }
+    },
+    "topics": [
+      "Probestunde",
+      "Kinderkurse",
+      "Erwachsenen-Anfänger",
+      "Technik verbessern",
+      "Preise & Termine"
+    ],
+    "consent": {
+      "text": "Ich bin einverstanden, dass ich zu meiner Anfrage kontaktiert werde.",
+      "note": "Wir teilen deine Daten nie. (Demo)"
+    },
+    "cta": "Nachricht senden",
+    "contact": {
+      "email": "hello@getwet.school (Demo)",
+      "phone": "+49 000 000000 (Demo)"
+    },
+    "errors": {
+      "name": "Bitte gib deinen Namen ein.",
+      "emailRequired": "Bitte gib deine E-Mail ein.",
+      "emailInvalid": "Bitte gib eine gültige E-Mail ein.",
+      "message": "Bitte schreibe eine kurze Nachricht.",
+      "consent": "Bitte bestätige, dass wir dich kontaktieren dürfen."
+    }
+  }
+}

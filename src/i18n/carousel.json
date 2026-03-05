@@ -1,0 +1,78 @@
+{
+  "EN": {
+    "kicker": "WHAT LESSONS FEEL LIKE",
+    "title": "Calm technique. Real progress.",
+    "subtitle": "Progress-powered swim lessons for kids and families — structured levels, water safety habits, and coach-led feedback designed to build confident swimmers.",
+    "learnMore": "Learn more",
+    "items": [
+      {
+        "title": "Progress-Powered Swim Lessons",
+        "caption": "Skill-based levels that build breath control, floating, and stroke fundamentals—step by step.",
+        "tag": "Level System"
+      },
+      {
+        "title": "Water Safety First",
+        "caption": "Instructor-led routines: safe entry, supervision habits, and confidence in deeper water.",
+        "tag": "Safety"
+      },
+      {
+        "title": "Technique + Confidence",
+        "caption": "Freestyle basics, kick timing, and streamlined body position—taught in a calm, kid-friendly way.",
+        "tag": "Technique"
+      },
+      {
+        "title": "Small Class Sizes",
+        "caption": "More attention per swimmer with structured feedback—ideal for beginners and nervous kids.",
+        "tag": "Small Groups"
+      },
+      {
+        "title": "Family-Friendly Scheduling",
+        "caption": "Flexible lesson times with consistent progress tracking—built for busy parents.",
+        "tag": "Convenience"
+      },
+      {
+        "title": "Coach Training Standards",
+        "caption": "Consistent coaching cues and milestone checks to support measurable improvement.",
+        "tag": "Training"
+      }
+    ]
+  },
+  "DE": {
+    "kicker": "WIE SICH UNTERRICHT ANFÜHLT",
+    "title": "Ruhige Technik. Echte Fortschritte.",
+    "subtitle": "Fortschrittsorientierte Schwimmkurse für Kinder und Familien — strukturierte Levels, Wasser-Sicherheitsroutinen und Coach-Feedback für selbstbewusste Schwimmer:innen.",
+    "learnMore": "Mehr erfahren",
+    "items": [
+      {
+        "title": "Fortschrittsorientierte Schwimmkurse",
+        "caption": "Level-basierte Stufen für Atemkontrolle, Schweben und Schwimmgrundlagen — Schritt für Schritt.",
+        "tag": "Level-System"
+      },
+      {
+        "title": "Wasser-Sicherheit zuerst",
+        "caption": "Geführte Routinen: sicherer Einstieg, Aufsicht-Gewohnheiten und Vertrauen im tieferen Wasser.",
+        "tag": "Sicherheit"
+      },
+      {
+        "title": "Technik + Selbstvertrauen",
+        "caption": "Kraul-Basics, Kick-Timing und stromlinienförmige Körperlage — ruhig und kinderfreundlich vermittelt.",
+        "tag": "Technik"
+      },
+      {
+        "title": "Kleine Gruppen",
+        "caption": "Mehr Aufmerksamkeit pro Kind mit strukturiertem Feedback — ideal für Anfänger:innen und unsichere Kinder.",
+        "tag": "Kleine Gruppen"
+      },
+      {
+        "title": "Familienfreundliche Zeiten",
+        "caption": "Flexible Termine mit konsistentem Fortschritts-Tracking — gemacht für vielbeschäftigte Eltern.",
+        "tag": "Flexibel"
+      },
+      {
+        "title": "Coach-Standards",
+        "caption": "Klare Coaching-Cues und Meilenstein-Checks für messbare Verbesserungen.",
+        "tag": "Training"
+      }
+    ]
+  }
+}

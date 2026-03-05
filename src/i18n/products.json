@@ -1,0 +1,333 @@
+{
+  "EN": {
+    "kicker": "Shop essentials",
+    "title": "Products that make lessons smoother",
+    "subtitle": "Coach-picked gear for comfort, confidence, and progress — designed to fit our clean, premium getWet vibe.",
+    "searchPlaceholder": "Search goggles, fins, kickboards…",
+    "cart": "Cart",
+    "clear": "Clear",
+    "itemsCount": "{count} items",
+    "priceLabel": "Price",
+    "viewDetails": "View details",
+    "hideDetails": "Hide details",
+    "addToCart": "Add to cart",
+    "productDetailsTitle": "Product details",
+    "shipsDemo": "Ships in 1–3 days (demo)",
+    "tagFreeReturns": "Free returns (demo)",
+    "tagCoachApproved": "Coach-approved",
+    "tagWaterSafe": "Water-safe materials",
+    "noMatchesTitle": "No matches",
+    "noMatchesText": "Try a different search or clear filters.",
+    "demoNote": "Demo store UI only — cart is local state (no backend yet).",
+
+    "filters": {
+      "categories": {
+        "All": "All",
+        "Accessories": "Accessories",
+        "Training": "Training",
+        "Safety": "Safety",
+        "Footwear": "Footwear"
+      },
+      "priceChips": {
+        "under20": "Under €20",
+        "20to50": "€20–€50",
+        "50plus": "€50+"
+      }
+    },
+
+    "drawer": {
+      "yourCart": "Your cart",
+      "itemsLabel": "{count} item{plural}",
+      "emptyTitle": "Your cart is empty",
+      "emptyText": "Add an item to see it here.",
+      "remove": "Remove",
+      "subtotal": "Subtotal",
+      "continueShopping": "Continue shopping",
+      "checkout": "Checkout",
+      "demoPayment": "Demo only — no payment flow connected.",
+      "decQty": "Decrease quantity",
+      "incQty": "Increase quantity"
+    },
+
+    "products": [
+      {
+        "id": "goggles-pro",
+        "name": "AquaSight Goggles",
+        "emojiLabel": "Goggles",
+        "category": "Accessories",
+        "badge": "Popular",
+        "desc": "Comfort seal + anti-fog clarity for lessons and lap sessions.",
+        "specs": ["Anti-fog coated lenses", "Soft silicone seal", "UV protection"],
+        "details": [
+          "Wide peripheral vision for calmer starts",
+          "Easy-adjust strap (kid-friendly)",
+          "Includes protective case (demo)"
+        ]
+      },
+      {
+        "id": "silicone-cap",
+        "name": "HydroFlex Swim Cap",
+        "emojiLabel": "Swim cap",
+        "category": "Accessories",
+        "badge": "",
+        "desc": "Smooth cap that stays in place without pulling hair.",
+        "specs": ["Comfort fit", "Low-drag profile", "Unisex sizing"],
+        "details": [
+          "Helps keep hair out of the face",
+          "Gentle edge to reduce pressure marks",
+          "Great for training & beginner sessions"
+        ]
+      },
+      {
+        "id": "kickboard-core",
+        "name": "CoreKick Kickboard",
+        "emojiLabel": "Kickboard",
+        "category": "Training",
+        "badge": "Best value",
+        "desc": "Stable board to improve kick technique and body position.",
+        "specs": ["Buoyant EVA foam", "Grip channels", "Chlorine-resistant"],
+        "details": [
+          "Coach favorite for structured drills",
+          "Rounded edges for comfortable holds",
+          "Suitable for kids & adults"
+        ]
+      },
+      {
+        "id": "pool-noodles",
+        "name": "FloatEase Pool Noodle",
+        "emojiLabel": "Float support",
+        "category": "Safety",
+        "badge": "",
+        "desc": "Versatile support for confidence-building practice.",
+        "specs": ["Lightweight", "High buoyancy", "Durable foam"],
+        "details": [
+          "Perfect for balance and breathing drills",
+          "Helps nervous swimmers feel secure",
+          "Easy to store & rinse clean"
+        ]
+      },
+      {
+        "id": "snorkel-set",
+        "name": "ClearBreath Snorkel Set",
+        "emojiLabel": "Snorkel",
+        "category": "Training",
+        "badge": "",
+        "desc": "Focus on technique without interrupting strokes for air.",
+        "specs": ["Comfort mouthpiece", "Splash guard", "Quick-release strap"],
+        "details": [
+          "Great for freestyle technique work",
+          "Helps build calm rhythm in the water",
+          "Works well with kickboard drills"
+        ]
+      },
+      {
+        "id": "short-fins",
+        "name": "SwiftFin Training Fins",
+        "emojiLabel": "Fins",
+        "category": "Training",
+        "badge": "",
+        "desc": "Short-blade fins to build ankle mobility and propulsion.",
+        "specs": ["Short blade design", "Soft foot pocket", "Non-slip texture"],
+        "details": [
+          "Improves kick efficiency over time",
+          "Comfort fit to reduce rubbing",
+          "Ideal for intermediate sessions"
+        ]
+      },
+      {
+        "id": "float-belt",
+        "name": "BalancePro Float Belt",
+        "emojiLabel": "Float belt",
+        "category": "Safety",
+        "badge": "",
+        "desc": "Adjustable buoyancy belt for upright practice and drills.",
+        "specs": ["Adjustable blocks", "Secure buckle", "Comfort strap"],
+        "details": [
+          "Confidence support for deep-water practice",
+          "Lets arms move freely for form drills",
+          "Easy to tighten & loosen"
+        ]
+      },
+      {
+        "id": "water-shoes",
+        "name": "WaveGrip Water Shoes",
+        "emojiLabel": "Water shoes",
+        "category": "Footwear",
+        "badge": "",
+        "desc": "Grip + comfort for wet surfaces around pool and beach.",
+        "specs": ["Quick-dry upper", "Anti-slip sole", "Lightweight fit"],
+        "details": [
+          "Helps prevent slipping around pools",
+          "Comfortable for short walks",
+          "Rinses clean easily"
+        ]
+      }
+    ]
+  },
+
+  "DE": {
+    "kicker": "Shop-Essentials",
+    "title": "Produkte, die Unterricht leichter machen",
+    "subtitle": "Coach-ausgewählte Ausrüstung für Komfort, Sicherheit und Fortschritt — passend zur cleanen, premium getWet Stimmung.",
+    "searchPlaceholder": "Suche nach Brille, Flossen, Kickboard…",
+    "cart": "Warenkorb",
+    "clear": "Zurücksetzen",
+    "itemsCount": "{count} Artikel",
+    "priceLabel": "Preis",
+    "viewDetails": "Details ansehen",
+    "hideDetails": "Details schließen",
+    "addToCart": "In den Warenkorb",
+    "productDetailsTitle": "Produktdetails",
+    "shipsDemo": "Versand in 1–3 Tagen (Demo)",
+    "tagFreeReturns": "Kostenlose Rückgabe (Demo)",
+    "tagCoachApproved": "Coach-geprüft",
+    "tagWaterSafe": "Wasserfeste Materialien",
+    "noMatchesTitle": "Keine Treffer",
+    "noMatchesText": "Versuche eine andere Suche oder setze Filter zurück.",
+    "demoNote": "Demo-Shop UI — Warenkorb ist nur Local State (kein Backend).",
+
+    "filters": {
+      "categories": {
+        "All": "Alle",
+        "Accessories": "Zubehör",
+        "Training": "Training",
+        "Safety": "Sicherheit",
+        "Footwear": "Schuhe"
+      },
+      "priceChips": {
+        "under20": "Unter 20 €",
+        "20to50": "20–50 €",
+        "50plus": "Über 50 €"
+      }
+    },
+
+    "drawer": {
+      "yourCart": "Dein Warenkorb",
+      "itemsLabel": "{count} Artikel{plural}",
+      "emptyTitle": "Dein Warenkorb ist leer",
+      "emptyText": "Füge ein Produkt hinzu, um es hier zu sehen.",
+      "remove": "Entfernen",
+      "subtotal": "Zwischensumme",
+      "continueShopping": "Weiter shoppen",
+      "checkout": "Zur Kasse",
+      "demoPayment": "Nur Demo — keine Zahlung angebunden.",
+      "decQty": "Menge verringern",
+      "incQty": "Menge erhöhen"
+    },
+
+    "products": [
+      {
+        "id": "goggles-pro",
+        "name": "AquaSight Schwimmbrille",
+        "emojiLabel": "Schwimmbrille",
+        "category": "Accessories",
+        "badge": "Beliebt",
+        "desc": "Komfort-Dichtung + Anti-Beschlag für Unterricht und Bahnen.",
+        "specs": ["Anti-Beschlag beschichtete Gläser", "Weiche Silikon-Dichtung", "UV-Schutz"],
+        "details": [
+          "Weites Sichtfeld für ruhigere Starts",
+          "Einfach verstellbares Band (kinderfreundlich)",
+          "Inklusive Schutzcase (Demo)"
+        ]
+      },
+      {
+        "id": "silicone-cap",
+        "name": "HydroFlex Badekappe",
+        "emojiLabel": "Badekappe",
+        "category": "Accessories",
+        "badge": "",
+        "desc": "Sitzt sicher und zieht weniger an den Haaren.",
+        "specs": ["Komfort-Fit", "Weniger Widerstand", "Unisex-Größe"],
+        "details": [
+          "Hält Haare aus dem Gesicht",
+          "Sanfter Rand für weniger Druckstellen",
+          "Ideal für Training & Anfänger:innen"
+        ]
+      },
+      {
+        "id": "kickboard-core",
+        "name": "CoreKick Kickboard",
+        "emojiLabel": "Kickboard",
+        "category": "Training",
+        "badge": "Top Preis",
+        "desc": "Stabiles Board für Kick-Technik und Körperlage.",
+        "specs": ["Schwimmfähiger EVA-Schaum", "Griffkanäle", "Chlorresistent"],
+        "details": [
+          "Coach-Favorit für strukturierte Drills",
+          "Abgerundete Kanten für besseren Halt",
+          "Für Kinder & Erwachsene geeignet"
+        ]
+      },
+      {
+        "id": "pool-noodles",
+        "name": "FloatEase Pool-Nudel",
+        "emojiLabel": "Auftrieb",
+        "category": "Safety",
+        "badge": "",
+        "desc": "Vielseitige Unterstützung zum Vertrauen-Aufbauen.",
+        "specs": ["Leicht", "Hoher Auftrieb", "Robuster Schaum"],
+        "details": [
+          "Perfekt für Balance- und Atemdrills",
+          "Hilft unsicheren Schwimmer:innen",
+          "Einfach zu lagern & abspülen"
+        ]
+      },
+      {
+        "id": "snorkel-set",
+        "name": "ClearBreath Schnorchel-Set",
+        "emojiLabel": "Schnorchel",
+        "category": "Training",
+        "badge": "",
+        "desc": "Technik-Fokus ohne Atemunterbrechung beim Schwimmen.",
+        "specs": ["Komfort-Mundstück", "Spritzschutz", "Schnellverschluss-Band"],
+        "details": [
+          "Super für Kraul-Technik",
+          "Hilft beim ruhigen Rhythmus im Wasser",
+          "Passt gut zu Kickboard-Drills"
+        ]
+      },
+      {
+        "id": "short-fins",
+        "name": "SwiftFin Trainingsflossen",
+        "emojiLabel": "Flossen",
+        "category": "Training",
+        "badge": "",
+        "desc": "Kurze Flossen für Mobilität, Kick und Vortrieb.",
+        "specs": ["Kurzes Blatt", "Weiche Fußtasche", "Rutschfeste Struktur"],
+        "details": [
+          "Verbessert Kick-Effizienz mit der Zeit",
+          "Komfort-Fit gegen Scheuern",
+          "Ideal für Fortgeschrittene"
+        ]
+      },
+      {
+        "id": "float-belt",
+        "name": "BalancePro Auftriebsgürtel",
+        "emojiLabel": "Gürtel",
+        "category": "Safety",
+        "badge": "",
+        "desc": "Verstellbarer Gürtel für aufrechte Übungen und Drills.",
+        "specs": ["Verstellbare Blöcke", "Sicherer Verschluss", "Komfort-Gurt"],
+        "details": [
+          "Mehr Sicherheit im Tiefwasser",
+          "Arme bleiben frei für Technik-Drills",
+          "Leicht enger/weiter zu stellen"
+        ]
+      },
+      {
+        "id": "water-shoes",
+        "name": "WaveGrip Wasserschuhe",
+        "emojiLabel": "Wasserschuhe",
+        "category": "Footwear",
+        "badge": "",
+        "desc": "Grip + Komfort für nasse Flächen am Pool und Strand.",
+        "specs": ["Schnelltrocknendes Obermaterial", "Anti-Rutsch-Sohle", "Leicht & bequem"],
+        "details": [
+          "Hilft gegen Ausrutschen am Pool",
+          "Bequem für kurze Wege",
+          "Einfach abspülbar"
+        ]
+      }
+    ]
+  }
+}

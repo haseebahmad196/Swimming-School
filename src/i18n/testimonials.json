@@ -1,0 +1,112 @@
+{
+  "EN": {
+    "kicker": "REVIEWS",
+    "title": "Parents love the progress. Swimmers feel the difference.",
+    "subtitle": "Real feedback from kids, adults, and families — focused on confidence, technique, and a calm learning environment.",
+    "ctaReadMore": "Read More",
+    "ctaBookTrial": "Book a Trial",
+    "dotAria": "Go to review {n}",
+    "starsAria": "{value} out of 5 stars",
+    "trust": {
+      "aTitle": "Structured levels",
+      "aText": "Clear milestones and progression",
+      "bTitle": "Calm coaching",
+      "bText": "Confidence-first learning environment",
+      "cTitle": "Transparent pricing",
+      "cText": "Monthly plans visible on site"
+    },
+    "items": [
+      {
+        "stars": 5,
+        "quote": "My daughter was scared of deep water. After a few weeks, she’s calm, focused, and actually excited to go. The level system makes progress obvious.",
+        "name": "Aylin K.",
+        "initials": "AK",
+        "type": "Kids lessons",
+        "location": "Karlsruhe",
+        "tag": "Confidence"
+      },
+      {
+        "stars": 5,
+        "quote": "The coaching is super clear—one correction at a time. I finally fixed my breathing rhythm and can swim longer without panic.",
+        "name": "Marco S.",
+        "initials": "MS",
+        "type": "Adult lessons",
+        "location": "Karlsruhe",
+        "tag": "Technique"
+      },
+      {
+        "stars": 5,
+        "quote": "Small groups really matter. The instructor noticed details I never got feedback on before. Great structure and friendly environment.",
+        "name": "Sofia R.",
+        "initials": "SR",
+        "type": "Kids lessons",
+        "location": "Durlach",
+        "tag": "Small groups"
+      },
+      {
+        "stars": 5,
+        "quote": "We picked a monthly plan because the pricing is transparent. The sessions feel premium, and the progress milestones are motivating for kids.",
+        "name": "Jonas M.",
+        "initials": "JM",
+        "type": "Family plan",
+        "location": "Karlsruhe",
+        "tag": "Pricing clarity"
+      }
+    ]
+  },
+  "DE": {
+    "kicker": "BEWERTUNGEN",
+    "title": "Eltern lieben die Fortschritte. Schwimmer:innen merken den Unterschied.",
+    "subtitle": "Echtes Feedback von Kindern, Erwachsenen und Familien — mit Fokus auf Sicherheit, Technik und eine ruhige Lernatmosphäre.",
+    "ctaReadMore": "Mehr lesen",
+    "ctaBookTrial": "Probestunde buchen",
+    "dotAria": "Zur Bewertung {n}",
+    "starsAria": "{value} von 5 Sternen",
+    "trust": {
+      "aTitle": "Strukturierte Levels",
+      "aText": "Klare Meilensteine und Progression",
+      "bTitle": "Ruhiges Coaching",
+      "bText": "Confidence-first Lernumfeld",
+      "cTitle": "Transparente Preise",
+      "cText": "Monatspakete direkt auf der Website"
+    },
+    "items": [
+      {
+        "stars": 5,
+        "quote": "Meine Tochter hatte Angst vor tiefem Wasser. Nach ein paar Wochen ist sie ruhig, konzentriert und freut sich sogar auf den Unterricht. Das Level-System macht Fortschritt sichtbar.",
+        "name": "Aylin K.",
+        "initials": "AK",
+        "type": "Kinderkurse",
+        "location": "Karlsruhe",
+        "tag": "Selbstvertrauen"
+      },
+      {
+        "stars": 5,
+        "quote": "Das Coaching ist super klar — eine Korrektur nach der anderen. Ich habe endlich meinen Atemrhythmus verbessert und kann länger schwimmen, ohne Panik.",
+        "name": "Marco S.",
+        "initials": "MS",
+        "type": "Erwachsenenkurse",
+        "location": "Karlsruhe",
+        "tag": "Technik"
+      },
+      {
+        "stars": 5,
+        "quote": "Kleine Gruppen machen wirklich einen Unterschied. Der Coach hat Details gesehen, zu denen ich früher nie Feedback bekam. Super Struktur und freundliche Atmosphäre.",
+        "name": "Sofia R.",
+        "initials": "SR",
+        "type": "Kinderkurse",
+        "location": "Durlach",
+        "tag": "Kleine Gruppen"
+      },
+      {
+        "stars": 5,
+        "quote": "Wir haben ein Monatspaket gewählt, weil die Preise transparent sind. Die Sessions wirken premium, und die Meilensteine motivieren die Kinder.",
+        "name": "Jonas M.",
+        "initials": "JM",
+        "type": "Familienpaket",
+        "location": "Karlsruhe",
+        "tag": "Preisklarheit"
+      }
+    ]
+  }
+}

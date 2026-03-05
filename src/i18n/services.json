@@ -1,0 +1,232 @@
+{
+  "EN": {
+    "kicker": "SERVICES & PRICING",
+    "title": "Transparent plans—no need to call for prices.",
+    "subtitle": "Clear monthly pricing, lesson frequency, and training focus—so families can choose the right plan quickly and confidently.",
+    "ctaPrimary": "Explore Courses",
+    "ctaSecondary": "Book a Trial",
+    "detailsOpen": "Open details",
+    "detailsClose": "Close details",
+    "moreDetailsTitle": "More details",
+    "pricingTitle": "Transparent pricing",
+    "pricingSubtitle": "Monthly plans shown with lesson frequency and effective hourly rate.",
+    "pricingNote": "Note: Prices are a realistic starting point for Germany and can be adjusted per location and pool costs.",
+    "chipFrom": "From",
+    "chipPerMonth": "/mo",
+    "pricingEach": "each",
+    "pricingLessonLine": "lessons ·",
+    "pricingMinutes": "min each",
+    "pricingEffective": "effective",
+    "pricingAge": "Age",
+    "pricingGroupSize": "Group size",
+    "summary": {
+      "aTitle": "Small groups",
+      "aText": "Better attention per swimmer",
+      "bTitle": "Clear levels",
+      "bText": "Visible milestones each month",
+      "cTitle": "Safety-first",
+      "cText": "Routines built into every lesson"
+    },
+    "services": [
+      {
+        "icon": "levels",
+        "title": "Kids group lessons (level-based)",
+        "desc": "Structured swim curriculum for children with clear milestones—comfort, breathing, float, and strokes.",
+        "points": [
+          "Level progression with measurable goals",
+          "Small groups + consistent coaching cues",
+          "Weekly milestones and technique focus"
+        ],
+        "morePoints": [
+          "Warm-up → skill block → practice → recap (every session)",
+          "Milestone checks to reduce plateaus and keep motivation high",
+          "Optional focus sessions for breathing, kicks, or balance",
+          "Parent-friendly progress summaries"
+        ],
+        "pricing": [
+          { "name": "Starter", "priceMonthly": 89, "lessonsPerMonth": 4, "minutesPerLesson": 45, "age": "4–8", "groupSize": "Up to 6" },
+          { "name": "Progress", "priceMonthly": 149, "lessonsPerMonth": 8, "minutesPerLesson": 45, "age": "4–12", "groupSize": "Up to 6" },
+          { "name": "Intensive", "priceMonthly": 199, "lessonsPerMonth": 12, "minutesPerLesson": 45, "age": "6–12", "groupSize": "Up to 6" }
+        ]
+      },
+      {
+        "icon": "safety",
+        "title": "Water safety fundamentals",
+        "desc": "Safety routines included in every lesson—building supervision habits, confidence, and responsible behavior in water.",
+        "points": [
+          "Safe entry and pool rules built-in",
+          "Confidence in deeper water",
+          "Coach-led awareness and calm exposure"
+        ],
+        "morePoints": [
+          "Age-appropriate safety behaviors (signals, edge rules, controlled entry)",
+          "Comfort-first approach to reduce fear without pressure",
+          "Instructor positioning and scanning patterns during drills",
+          "Simple parent guidance for safe practice outside lessons"
+        ],
+        "pricing": [
+          { "name": "Safety Booster", "priceMonthly": 59, "lessonsPerMonth": 2, "minutesPerLesson": 60, "age": "Any", "groupSize": "Up to 8" },
+          { "name": "Safety Track", "priceMonthly": 109, "lessonsPerMonth": 4, "minutesPerLesson": 60, "age": "Any", "groupSize": "Up to 8" },
+          { "name": "1:1 Safety", "priceMonthly": 220, "lessonsPerMonth": 4, "minutesPerLesson": 45, "age": "Any", "groupSize": "Private" }
+        ]
+      },
+      {
+        "icon": "coach",
+        "title": "Private coaching (1:1)",
+        "desc": "Personalized instruction for faster improvements—stroke mechanics, breathing, and confidence-building.",
+        "points": [
+          "Technique correction with targeted drills",
+          "Personal plan + measurable goals",
+          "Ideal for anxious swimmers or rapid progress"
+        ],
+        "morePoints": [
+          "Micro-corrections: one focus point at a time (faster learning)",
+          "Video-style feedback cues (optional later feature)",
+          "Freestyle and backstroke fundamentals",
+          "Confidence-first coaching with calm pacing"
+        ],
+        "pricing": [
+          { "name": "Single", "priceMonthly": 55, "lessonsPerMonth": 1, "minutesPerLesson": 45, "age": "Any", "groupSize": "Private" },
+          { "name": "Standard", "priceMonthly": 210, "lessonsPerMonth": 4, "minutesPerLesson": 45, "age": "Any", "groupSize": "Private" },
+          { "name": "Pro", "priceMonthly": 390, "lessonsPerMonth": 8, "minutesPerLesson": 45, "age": "Any", "groupSize": "Private" }
+        ]
+      },
+      {
+        "icon": "schedule",
+        "title": "Adult lessons (small group)",
+        "desc": "Adult-friendly coaching with a structured plan—comfort in water, breathing, and technique without pressure.",
+        "points": [
+          "Beginner to intermediate adult tracks",
+          "Technique + endurance foundations",
+          "Clear progression and confidence focus"
+        ],
+        "morePoints": [
+          "Breathing rhythm, body position, efficient kicking",
+          "Confidence-first approach for nervous beginners",
+          "Simple progression checkpoints each month",
+          "Optional add-on: private session for fast correction"
+        ],
+        "pricing": [
+          { "name": "Adult Starter", "priceMonthly": 99, "lessonsPerMonth": 4, "minutesPerLesson": 60, "age": "16+", "groupSize": "Up to 8" },
+          { "name": "Adult Progress", "priceMonthly": 169, "lessonsPerMonth": 8, "minutesPerLesson": 60, "age": "16+", "groupSize": "Up to 8" },
+          { "name": "Adult Intensive", "priceMonthly": 229, "lessonsPerMonth": 12, "minutesPerLesson": 60, "age": "16+", "groupSize": "Up to 8" }
+        ]
+      }
+    ]
+  },
+  "DE": {
+    "kicker": "LEISTUNGEN & PREISE",
+    "title": "Transparente Pakete – keine Preis-Anrufe nötig.",
+    "subtitle": "Klare Monatspläne mit Frequenz und Trainingsfokus – damit Familien schnell und sicher das passende Angebot wählen.",
+    "ctaPrimary": "Kurse ansehen",
+    "ctaSecondary": "Probestunde buchen",
+    "detailsOpen": "Details öffnen",
+    "detailsClose": "Details schließen",
+    "moreDetailsTitle": "Mehr Details",
+    "pricingTitle": "Transparente Preise",
+    "pricingSubtitle": "Monatspläne mit Häufigkeit und effektivem Stundensatz.",
+    "pricingNote": "Hinweis: Preise sind ein realistischer Startwert für Deutschland und können je Standort und Poolkosten angepasst werden.",
+    "chipFrom": "Ab",
+    "chipPerMonth": "/Monat",
+    "pricingEach": "je",
+    "pricingLessonLine": "Einheiten ·",
+    "pricingMinutes": "Min je Einheit",
+    "pricingEffective": "effektiv",
+    "pricingAge": "Alter",
+    "pricingGroupSize": "Gruppengröße",
+    "summary": {
+      "aTitle": "Kleine Gruppen",
+      "aText": "Mehr Aufmerksamkeit pro Schwimmer:in",
+      "bTitle": "Klare Levels",
+      "bText": "Sichtbare Meilensteine jeden Monat",
+      "cTitle": "Sicherheit zuerst",
+      "cText": "Routinen in jeder Stunde integriert"
+    },
+    "services": [
+      {
+        "icon": "levels",
+        "title": "Kinder-Gruppenkurse (Level-basiert)",
+        "desc": "Strukturierter Kursplan mit klaren Meilensteinen – Wohlfühlen, Atmung, Schweben und Schwimmtechniken.",
+        "points": [
+          "Level-Fortschritt mit messbaren Zielen",
+          "Kleine Gruppen + konsistente Coaching-Cues",
+          "Wöchentliche Meilensteine und Technikfokus"
+        ],
+        "morePoints": [
+          "Warm-up → Skill-Block → Üben → Recap (jede Stunde)",
+          "Meilenstein-Checks gegen Plateaus und für Motivation",
+          "Optional: Fokus-Sessions für Atmung, Kick oder Balance",
+          "Elternfreundliche Fortschritts-Zusammenfassungen"
+        ],
+        "pricing": [
+          { "name": "Starter", "priceMonthly": 89, "lessonsPerMonth": 4, "minutesPerLesson": 45, "age": "4–8", "groupSize": "Bis 6" },
+          { "name": "Progress", "priceMonthly": 149, "lessonsPerMonth": 8, "minutesPerLesson": 45, "age": "4–12", "groupSize": "Bis 6" },
+          { "name": "Intensiv", "priceMonthly": 199, "lessonsPerMonth": 12, "minutesPerLesson": 45, "age": "6–12", "groupSize": "Bis 6" }
+        ]
+      },
+      {
+        "icon": "safety",
+        "title": "Wasser-Sicherheitsgrundlagen",
+        "desc": "Sicherheitsroutinen in jeder Stunde – Aufsicht-Gewohnheiten, Vertrauen und verantwortliches Verhalten im Wasser.",
+        "points": [
+          "Sicherer Einstieg und Pool-Regeln integriert",
+          "Mehr Sicherheit im tieferen Wasser",
+          "Coach-geführte Aufmerksamkeit & ruhige Gewöhnung"
+        ],
+        "morePoints": [
+          "Altersgerechte Sicherheitsregeln (Signale, Randregeln, kontrollierter Einstieg)",
+          "Comfort-first Ansatz – Angst reduzieren ohne Druck",
+          "Trainer-Positionierung und Scan-Muster während Drills",
+          "Einfache Eltern-Tipps für sicheres Üben außerhalb"
+        ],
+        "pricing": [
+          { "name": "Safety Booster", "priceMonthly": 59, "lessonsPerMonth": 2, "minutesPerLesson": 60, "age": "Alle", "groupSize": "Bis 8" },
+          { "name": "Safety Track", "priceMonthly": 109, "lessonsPerMonth": 4, "minutesPerLesson": 60, "age": "Alle", "groupSize": "Bis 8" },
+          { "name": "1:1 Safety", "priceMonthly": 220, "lessonsPerMonth": 4, "minutesPerLesson": 45, "age": "Alle", "groupSize": "Privat" }
+        ]
+      },
+      {
+        "icon": "coach",
+        "title": "Privat-Coaching (1:1)",
+        "desc": "Individuelles Training für schnellere Fortschritte – Technik, Atmung und Selbstvertrauen.",
+        "points": [
+          "Technik-Korrektur mit gezielten Drills",
+          "Persönlicher Plan + messbare Ziele",
+          "Ideal für unsichere Schwimmer:innen oder schnellen Fortschritt"
+        ],
+        "morePoints": [
+          "Micro-Corrections: jeweils ein Fokuspunkt (schnelleres Lernen)",
+          "Optional später: Video-Feedback-Cues",
+          "Grundlagen für Kraul und Rücken",
+          "Ruhiges Coaching mit Comfort-first Tempo"
+        ],
+        "pricing": [
+          { "name": "Einzeln", "priceMonthly": 55, "lessonsPerMonth": 1, "minutesPerLesson": 45, "age": "Alle", "groupSize": "Privat" },
+          { "name": "Standard", "priceMonthly": 210, "lessonsPerMonth": 4, "minutesPerLesson": 45, "age": "Alle", "groupSize": "Privat" },
+          { "name": "Pro", "priceMonthly": 390, "lessonsPerMonth": 8, "minutesPerLesson": 45, "age": "Alle", "groupSize": "Privat" }
+        ]
+      },
+      {
+        "icon": "schedule",
+        "title": "Erwachsenen-Kurse (kleine Gruppe)",
+        "desc": "Erwachsenenfreundliches Coaching mit Plan – Wassergewöhnung, Atmung und Technik ohne Druck.",
+        "points": [
+          "Tracks von Anfänger bis Fortgeschritten",
+          "Technik- und Ausdauer-Grundlagen",
+          "Klare Progression und Confidence-Fokus"
+        ],
+        "morePoints": [
+          "Atemrhythmus, Körperlage, effizientes Kicken",
+          "Comfort-first Ansatz für nervöse Anfänger:innen",
+          "Einfache Monats-Checkpoints für Fortschritt",
+          "Optional: Privatstunde für schnelle Korrektur"
+        ],
+        "pricing": [
+          { "name": "Adult Starter", "priceMonthly": 99, "lessonsPerMonth": 4, "minutesPerLesson": 60, "age": "16+", "groupSize": "Bis 8" },
+          { "name": "Adult Progress", "priceMonthly": 169, "lessonsPerMonth": 8, "minutesPerLesson": 60, "age": "16+", "groupSize": "Bis 8" },
+          { "name": "Adult Intensiv", "priceMonthly": 229, "lessonsPerMonth": 12, "minutesPerLesson": 60, "age": "16+", "groupSize": "Bis 8" }
+        ]
+      }
+    ]
+  }
+}

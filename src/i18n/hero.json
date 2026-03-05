@@ -1,0 +1,44 @@
+{
+  "EN": {
+    "kicker": "GETWET SWIMMING SCHOOL",
+    "title": "Learn to swim with confidence.",
+    "subtitle": "Structured lessons for kids and adults — calm coaching, clear progression, and a friendly environment.",
+    "ctaPrimary": "Book a Trial Lesson",
+    "ctaSecondary": "Explore Courses",
+    "cards": [
+      {
+        "title": "Small groups",
+        "text": "More attention per swimmer"
+      },
+      {
+        "title": "Clear levels",
+        "text": "Track progress weekly"
+      },
+      {
+        "title": "Calm coaching",
+        "text": "Confidence-first approach"
+      }
+    ]
+  },
+  "DE": {
+    "kicker": "GETWET SCHWIMMSCHULE",
+    "title": "Schwimmen lernen mit Selbstvertrauen.",
+    "subtitle": "Strukturierte Kurse für Kinder und Erwachsene — ruhiges Coaching, klare Fortschritte und eine freundliche Umgebung.",
+    "ctaPrimary": "Probestunde buchen",
+    "ctaSecondary": "Kurse entdecken",
+    "cards": [
+      {
+        "title": "Kleine Gruppen",
+        "text": "Mehr Aufmerksamkeit pro Schwimmer"
+      },
+      {
+        "title": "Klare Stufen",
+        "text": "Wöchentliche Fortschritte verfolgen"
+      },
+      {
+        "title": "Ruhiges Coaching",
+        "text": "Selbstvertrauen zuerst"
+      }
+    ]
+  }
+}

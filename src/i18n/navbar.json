@@ -1,0 +1,18 @@
+{
+  "EN": {
+    "home": "Home",
+    "courses": "Courses",
+    "contact": "Contact",
+    "shop": "Shop",
+    "offers": "Offers",
+    "langLabel": "Language"
+  },
+  "DE": {
+    "home": "Startseite",
+    "courses": "Kurse",
+    "contact": "Kontakt",
+    "shop": "Shop",
+    "offers": "Angebote",
+    "langLabel": "Sprache"
+  }
+}

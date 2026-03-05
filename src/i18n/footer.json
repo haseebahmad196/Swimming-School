@@ -1,0 +1,84 @@
+{
+  "EN": {
+    "brandLine": "Premium swimming school",
+    "brandText": "Calm coaching and clear progression — built for confidence in the water for kids, adults, and beginners.",
+    "quickLinks": "Quick links",
+    "programs": "Programs",
+    "contact": "Contact",
+    "links": {
+      "home": "Home",
+      "courses": "Courses",
+      "contact": "Contact"
+    },
+    "programItems": {
+      "kids": "Kids lessons",
+      "adult": "Adult beginner",
+      "technique": "Technique refinement",
+      "private": "Private coaching"
+    },
+    "contactItems": {
+      "email": "hello@getwet.school (demo)",
+      "phone": "+49 000 000000 (demo)",
+      "location": "Berlin, Germany (demo)",
+      "hours": "Mon–Sat • 07:00–20:00 (demo)"
+    },
+    "social": {
+      "ig": "Instagram",
+      "li": "LinkedIn",
+      "x": "X"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "subtitle": "Updates on classes, tips, and seasonal offers. (demo)",
+      "placeholder": "Email address",
+      "cta": "Join"
+    },
+    "bottom": {
+      "rights": "© {year} getWet. All rights reserved.",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "imprint": "Imprint"
+    }
+  },
+  "DE": {
+    "brandLine": "Premium Schwimmschule",
+    "brandText": "Ruhiges Coaching und klare Progression — für Sicherheit im Wasser bei Kindern, Erwachsenen und Anfänger:innen.",
+    "quickLinks": "Schnelllinks",
+    "programs": "Programme",
+    "contact": "Kontakt",
+    "links": {
+      "home": "Start",
+      "courses": "Kurse",
+      "contact": "Kontakt"
+    },
+    "programItems": {
+      "kids": "Kinderkurse",
+      "adult": "Erwachsenen-Anfänger",
+      "technique": "Technik verbessern",
+      "private": "Privat-Coaching"
+    },
+    "contactItems": {
+      "email": "hello@getwet.school (Demo)",
+      "phone": "+49 000 000000 (Demo)",
+      "location": "Berlin, Deutschland (Demo)",
+      "hours": "Mo–Sa • 07:00–20:00 (Demo)"
+    },
+    "social": {
+      "ig": "Instagram",
+      "li": "LinkedIn",
+      "x": "X"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "subtitle": "Updates zu Kursen, Tipps und saisonalen Angeboten. (Demo)",
+      "placeholder": "E-Mail-Adresse",
+      "cta": "Anmelden"
+    },
+    "bottom": {
+      "rights": "© {year} getWet. Alle Rechte vorbehalten.",
+      "privacy": "Datenschutz",
+      "terms": "AGB",
+      "imprint": "Impressum"
+    }
+  }
+}
